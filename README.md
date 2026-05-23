@@ -1,0 +1,1 @@
+# my-storymap-image
